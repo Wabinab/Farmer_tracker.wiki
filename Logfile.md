@@ -12,6 +12,7 @@
 * **Updated but not (manually) tested yet** (will be available in the next run): 
   * Stripping of value '\n' from `list_of_account_names`. This will fix the blacklist and whitelist saving from being ugly. 
   * printing of account names for "Cannot find any transfer. Manual checking required."
+  * Rather than numbers, we list their accounts which intersects, just in case they aren't actually farmers. You can check the example at `eg_blacklisted.yaml`. 
 
 ## 18 February 2022
 - There's an error with "Deprecation Warning: invalid escape sequence \s" but one don't know how to solve it. Particularly, it isn't a Python sequence, but Javascript, and one have almost no knowledge of JS. 
