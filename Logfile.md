@@ -2,7 +2,8 @@
 
 ## 19 February 2022
 - Implement most of the other logic. Reaches MVP. 
-* There are things that aren't implement yet, though. These are: 
+
+* **There are things that aren't implement yet, though. And there are things that might be some drawbacks**. These are: 
   * Not yet searching for more than one ancestor hierarchy. It searches for their parents, but not grandparents, yet. **This also means we didn't find all the False Positives supposed to be**. 
   * Blacklist and whitelist only for **current**, so if you run it the next time, you lose all your data stored previously. No support for ongoing storage yet. 
   * **Memory Usage** might be high if lots of data in memory. Though most probably this won't be significant if you have 16GB RAM only used up 65% (in my case) for example. 
