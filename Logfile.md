@@ -9,6 +9,10 @@
   * **DDOS attack prevention account**: website have DDOS prevention, so some requires manual checking; however one plan to loop it back in the future. That is, after all finish, those failed are compiled into a list, then go back into the loop to continue that again, after waiting for a while (15 seconds perhaps) so browser don't think you're DDOS-ing. **But then one look at it, it seems like some account just don't have any transfer (so no money in or out, but account successfully open?), and one doesn't know why, only keys... then perhaps there may be some investigation that can investigate further on this issue.**
   * **You might encounter website loading infinitely**. Wait for it to load for 10 seconds, if it doesn't show, need human manually stop the browser from loading and the program will continue itself. There are some unknown errors with this. 
 
+* **Updated but not (manually) tested yet** (will be available in the next run): 
+  * Stripping of value '\n' from `list_of_account_names`. This will fix the blacklist and whitelist saving from being ugly. 
+  * printing of account names for "Cannot find any transfer. Manual checking required."
+
 ## 18 February 2022
 - There's an error with "Deprecation Warning: invalid escape sequence \s" but one don't know how to solve it. Particularly, it isn't a Python sequence, but Javascript, and one have almost no knowledge of JS. 
 - Initial commit with initial files. 
