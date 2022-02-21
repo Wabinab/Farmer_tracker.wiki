@@ -1,5 +1,10 @@
 # Logfile shows the changes
 
+## 21 February 2022
+- Selenium can now select the combobox menus "Transfer" to list all transfer. This might lead to faster loading time if we kick out other elements. 
+- Data saving now move to "output" folder rather than on parent folder. 
+- Autosave logfile. 
+
 ## 19 February 2022
 - Implement most of the other logic. Reaches MVP. 
 
